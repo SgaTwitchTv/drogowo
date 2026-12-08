@@ -1,5 +1,5 @@
-:HL["/drogowo/_next/static/chunks/0sz23p7e55uir.css","style"]
+:HL["/drogowo/_next/static/chunks/1rlhuo0b2n_if.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"path","t":"oc","k":"baza-wiedzy/linie-na-jezdni","s":[]},"h":131168,"c":"$Q2"}]]
-0:{"b":"cfGKNsu0Al1jCkR5OOvh5","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"FD0PcWDr2jySXS6tLQBAX","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
